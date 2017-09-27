@@ -17,3 +17,11 @@ Now when checking remotes:
     heroku	https://git.heroku.com/tranquil-gorge-29763.git (push)
     origin	https://github.com/scoopfoundation13/scoopFoundation.git (fetch)
     origin	https://github.com/scoopfoundation13/scoopFoundation.git (push)
+
+If you are behind in commits to the new remote branch, run:
+
+    $ git pull heroku master
+
+To deploy the app:
+
+    $ git push heroku master
