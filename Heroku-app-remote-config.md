@@ -21,7 +21,7 @@ Now when checking the remote repositories:
     origin	https://github.com/scoopfoundation13/scoopFoundation.git (fetch)
     origin	https://github.com/scoopfoundation13/scoopFoundation.git (push)
 
-If you are behind in commits againste the new remote branch, run:
+If you are behind in commits against the new remote branch, run:
 
     $ git pull heroku master
 
