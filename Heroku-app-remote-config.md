@@ -13,6 +13,10 @@ Add the remote repository if needed by running:
 
     $ heroku git:remote -a tranquil-gorge-29763
 
+If you need it, get the Heroku CLI here:
+
+<https://devcenter.heroku.com/articles/heroku-cli>
+
 Now when checking the remote repositories:
 
     $ git remote -v
