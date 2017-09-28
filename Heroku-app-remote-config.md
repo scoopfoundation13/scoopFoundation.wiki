@@ -5,6 +5,7 @@ See if the heroku app is already listed, in terminal run:
     $ git remote -v
 
 Example output of command:
+
     origin https://github.com/scoopfoundation13/scoopFoundation.git (fetch)
     origin https://github.com/scoopfoundation13/scoopFoundation.git (push)
 
