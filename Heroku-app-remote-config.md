@@ -1,16 +1,18 @@
-Adding Heroku remote app to recently checked out github project
+Notes on adding the Heroku remote repository to a recently checked out github project.
 
-See if the heroku app is listed:
+See if the heroku app is already listed, in terminal run:
 
     $ git remote -v
+
+Example output of command:
     origin https://github.com/scoopfoundation13/scoopFoundation.git (fetch)
     origin https://github.com/scoopfoundation13/scoopFoundation.git (push)
 
-Add it if needed with:
+Add the remote repository if needed by running:
 
     $ heroku git:remote -a tranquil-gorge-29763
 
-Now when checking remotes:
+Now when checking the remote repositories:
 
     $ git remote -v
     heroku	https://git.heroku.com/tranquil-gorge-29763.git (fetch)
@@ -18,10 +20,10 @@ Now when checking remotes:
     origin	https://github.com/scoopfoundation13/scoopFoundation.git (fetch)
     origin	https://github.com/scoopfoundation13/scoopFoundation.git (push)
 
-If you are behind in commits to the new remote branch, run:
+If you are behind in commits againste the new remote branch, run:
 
     $ git pull heroku master
 
-To deploy the app:
+And then to deploy the app on Heroku run:
 
     $ git push heroku master
