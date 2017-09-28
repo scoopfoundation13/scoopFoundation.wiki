@@ -1,4 +1,4 @@
-Notes on adding the Heroku remote repository to a recently checked out github project.
+These notes are for developers who need to rebuild/deploy the Heroku application.
 
 You'll need the Heroku CLI installed on your machine. Instructions here:
 
