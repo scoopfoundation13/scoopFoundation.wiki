@@ -1,5 +1,9 @@
 Notes on adding the Heroku remote repository to a recently checked out github project.
 
+You'll need the Heroku CLI installed on your machine. Instructions here:
+
+<https://devcenter.heroku.com/articles/heroku-cli>
+
 See if the heroku app is already listed, in terminal run:
 
     $ git remote -v
@@ -12,10 +16,6 @@ Example output of command:
 Add the remote repository if needed by running:
 
     $ heroku git:remote -a tranquil-gorge-29763
-
-If you need it, get the Heroku CLI here:
-
-<https://devcenter.heroku.com/articles/heroku-cli>
 
 Now when checking the remote repositories:
 
