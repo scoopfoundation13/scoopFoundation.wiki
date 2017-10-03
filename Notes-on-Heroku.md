@@ -35,7 +35,7 @@ And then to deploy the app on Heroku run:
 
 The above deploys to the live production server!
 
-Read the following to create/use a staging deploy target:
+Read the following to use (or create) a Staging deploy target:
 <https://devcenter.heroku.com/articles/multiple-environments>
 
 And then to deploy the app to Staging run:
