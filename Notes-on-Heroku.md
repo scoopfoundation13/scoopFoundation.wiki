@@ -37,3 +37,7 @@ The above deploys to the live production server!
 
 Read the following to create/use a staging deploy target:
 <https://devcenter.heroku.com/articles/multiple-environments>
+
+And then to deploy the app to Staging run:
+
+    $ git push staging master
