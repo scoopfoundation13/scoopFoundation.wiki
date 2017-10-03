@@ -32,3 +32,8 @@ If you are behind in commits against the new remote branch, run:
 And then to deploy the app on Heroku run:
 
     $ git push heroku master
+
+The above deploys to the live production server!
+
+Read the following to create/use a staging deploy target:
+<https://devcenter.heroku.com/articles/multiple-environments>
