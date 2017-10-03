@@ -33,7 +33,7 @@ And then to deploy the app on Heroku run:
 
     $ git push heroku master
 
-The above deploys to the live production server!
+**The above deploys to the live production server!**
 
 Read the following to use (or create) a Staging deploy target:
 <https://devcenter.heroku.com/articles/multiple-environments>
