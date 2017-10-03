@@ -29,15 +29,15 @@ If you are behind in commits against the new remote branch, run:
 
     $ git pull heroku master
 
-**To deploy production run**:
+**To deploy the app to Production run:**
 
     $ git push heroku master
 
 
 
-Read the following to use (or create) a Staging deploy target:
+Read the following to use (or create) a **Staging** deploy target:
 <https://devcenter.heroku.com/articles/multiple-environments>
 
-And then to deploy the app to Staging run:
+**To deploy the app to Staging run:**
 
     $ git push staging master
