@@ -41,3 +41,7 @@ Read the following to use (or create) a **Staging** deploy target:
 **To deploy the app to Staging run:**
 
     $ git push staging master
+
+**To deploy a branch to Staging:**
+
+    $ git push staging [yourBranchName]:master
