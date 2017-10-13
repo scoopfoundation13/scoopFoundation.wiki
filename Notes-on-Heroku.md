@@ -13,7 +13,7 @@ Example output of command:
     origin https://github.com/scoopfoundation13/scoopFoundation.git (fetch)
     origin https://github.com/scoopfoundation13/scoopFoundation.git (push)
 
-Add the remote repository if needed by running:
+If it's not there (like in the example above), add the remote repository by running:
 
     $ heroku git:remote -a tranquil-gorge-29763
 
