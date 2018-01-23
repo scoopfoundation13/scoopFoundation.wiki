@@ -25,3 +25,5 @@ Should we use Custom Campaigns for AB Testing and dev filtering?
 - `https://www.scoopfoundation.com/?utm_source=dev&utm_medium=site&utm_campaign=dev-b`
 
 Or would that be an event level entry? EG: a button click with a note on where it came from
+
+[Advanced Google Analytics](https://analytics.google.com/analytics/academy/course/7)
