@@ -18,8 +18,10 @@
 
 `https://www.example.com/?utm_source=summer-mailer&utm_medium=email&utm_campaign=summer-sale`
 
-# Use Custom Campaigns for AB Testing, dev filtering.
+Should we use Custom Campaigns for AB Testing and dev filtering?
 - `https://www.scoopfoundation.com/?utm_source=prod&utm_medium=site&utm_campaign=prod-b`
 - `https://www.scoopfoundation.com/?utm_source=prod&utm_medium=site&utm_campaign=prod-a`
 - `https://www.scoopfoundation.com/?utm_source=dev&utm_medium=site&utm_campaign=dev-a`
 - `https://www.scoopfoundation.com/?utm_source=dev&utm_medium=site&utm_campaign=dev-b`
+
+Or would that be an event level entry? EG: a button click with a note on where it came from
