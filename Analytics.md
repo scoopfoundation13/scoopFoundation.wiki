@@ -24,7 +24,7 @@ Should we use Custom Campaigns for AB Testing and dev filtering? Or would that b
 [Advanced Google Analytics](https://analytics.google.com/analytics/academy/course/7)
 
 # Donate links: Yemenade gig (Feb 24)
-Facebook: https://www.scoopfoundation.com/?utm_source=fb&utm_medium=w&utm_campaign=yem#donate
-Instagram: https://www.scoopfoundation.com/?utm_source=ig&utm_medium=w&utm_campaign=yem#donate
-Twitter: https://www.scoopfoundation.com/?utm_source=tw&utm_medium=w&utm_campaign=yem#donate
-Email Newsletter: https://www.scoopfoundation.com/?utm_source=e&utm_medium=nl&utm_campaign=yem#donate
+- Facebook: https://www.scoopfoundation.com/?utm_source=fb&utm_medium=w&utm_campaign=yem#donate
+- Instagram: https://www.scoopfoundation.com/?utm_source=ig&utm_medium=w&utm_campaign=yem#donate
+- Twitter: https://www.scoopfoundation.com/?utm_source=tw&utm_medium=w&utm_campaign=yem#donate
+- Email Newsletter: https://www.scoopfoundation.com/?utm_source=e&utm_medium=nl&utm_campaign=yem#donate
