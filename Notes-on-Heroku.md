@@ -48,22 +48,22 @@ Read the following to use (or create) a **Staging** deploy target:
 
 
 **Setting environment variables:**
-// Update keys in: stripeTestKeys.js
-module.exports = {
-"STRIPE_SECRET_TEST": "sk_test_...",
-"STRIPE_PUBLIC_TEST": "pk_test_...",
-"STRIPE_PUBLIC_LIVE": "pk_live_..."
 
-// Referenced in: index.js
-<StripeProvider apiKey={stripeTestKeys.STRIPE_PUBLIC_LIVE}>
+    // Update keys in: stripeTestKeys.js
+    module.exports = {
+    "STRIPE_SECRET_TEST": "sk_test_...",
+    "STRIPE_PUBLIC_TEST": "pk_test_...",
+    "STRIPE_PUBLIC_LIVE": "pk_live_..."
 
-// environment config referenced in: server.js
-var stripe = require("stripe")(process.env.STRIPE_SECRET_LIVE ||
-stripeTestKeys.STRIPE_SECRET_TEST);
+    // Referenced in: index.js
+    <StripeProvider apiKey={stripeTestKeys.STRIPE_PUBLIC_LIVE}>
 
-// In terminal: Add environment variable STRIPE_SECRET_LIVE to Heroku
-app
-// SET
-$ heroku config:set STRIPE_SECRET_LIVE=YOUR_sk_live_KEY --remote heroku
-// REVIEW CONFIG
-$ heroku config --remote heroku
+    // environment config referenced in: server.js
+    var stripe = require("stripe")(process.env.STRIPE_SECRET_LIVE ||
+    stripeTestKeys.STRIPE_SECRET_TEST);
+
+    // In terminal: Add environment variable STRIPE_SECRET_LIVE to Heroku app
+    // SET
+    $ heroku config:set STRIPE_SECRET_LIVE=YOUR_sk_live_KEY --remote heroku
+    // REVIEW CONFIG
+    $ heroku config --remote heroku
