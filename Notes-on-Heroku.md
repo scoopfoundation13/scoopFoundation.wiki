@@ -62,8 +62,9 @@ Read the following to use (or create) a **Staging** deploy target:
     var stripe = require("stripe")(process.env.STRIPE_SECRET_LIVE ||
     stripeTestKeys.STRIPE_SECRET_TEST);
 
-    // In terminal: Add environment variable STRIPE_SECRET_LIVE to Heroku app
+    // In terminal: Add environment variable STRIPE_SECRET_LIVE and STRIPE_PUBLIC_LIVE to Heroku app
     // SET
     $ heroku config:set STRIPE_SECRET_LIVE=YOUR_sk_live_KEY --remote heroku
+    $ heroku config:set STRIPE_PUBLIC_LIVE=YOUR_pk_live_KEY --remote heroku
     // REVIEW CONFIG
     $ heroku config --remote heroku
