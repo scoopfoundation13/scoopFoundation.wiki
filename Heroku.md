@@ -1,6 +1,6 @@
-## Setup
-
 These notes are for developers who need to rebuild/deploy the Heroku application.
+
+## Setup
 
 You'll need the Heroku CLI installed on your machine. Instructions here:
 
