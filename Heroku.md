@@ -1,10 +1,14 @@
+## Setup
+
 These notes are for developers who need to rebuild/deploy the Heroku application.
 
 You'll need the Heroku CLI installed on your machine. Instructions here:
 
 <https://devcenter.heroku.com/articles/heroku-cli>
 
-See if the heroku app is already listed, in terminal run:
+### See if the heroku app is already listed
+
+In terminal run:
 
     $ git remote -v
 
@@ -29,11 +33,14 @@ If you are behind in commits against the new remote branch, run:
 
     $ git pull heroku master
 
+## Deploy to Prod
+
 **To deploy the app to Production run:**
 
     $ git push heroku master
 
 
+## Staging
 
 Read the following to use (or create) a **Staging** deploy target:
 <https://devcenter.heroku.com/articles/multiple-environments>
@@ -47,7 +54,7 @@ Read the following to use (or create) a **Staging** deploy target:
     $ git push staging [yourBranchName]:master
 
 
-**Setting environment variables:**
+## Heroku Environment variables
 
     // Update keys in: stripeTestKeys.js
     module.exports = {
@@ -66,5 +73,6 @@ Read the following to use (or create) a **Staging** deploy target:
     // and STRIPE_PUBLIC_LIVE to Heroku app
     $ heroku config:set STRIPE_SECRET_LIVE=YOUR_sk_live_KEY --remote heroku
     $ heroku config:set STRIPE_PUBLIC_LIVE=YOUR_pk_live_KEY --remote heroku
+
     // REVIEW CONFIG
     $ heroku config --remote heroku
